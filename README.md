@@ -51,10 +51,12 @@ Skills
   * Order status monitoring
   * Delivery performance evaluation
   * Sales Channels
-Dashboard-
+Dashboard- DataAnalysisimg1.png
 # Business Recommendations
   * Focus marketing campaigns on adult female customers.
   * Increase inventory for high-performing categories such as Sets and Kurtas.
   * Strengthen partnerships with top-performing marketplaces.
   * Launch promotional campaigns before peak sales periods.
   * Use customer demographic insights for targeted advertising.
+# Conclusion
+This dashboard provides a comprehensive view of Vrinda Store's sales performance and customer behavior. By leveraging Excel-based analytics and interactive visualizations, the project enables data-driven decision-making and supports business growth through actionable insights.
