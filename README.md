@@ -19,7 +19,7 @@ Assessed product category performance to identify top-selling products and custo
 Compared sales channels and order status to measure platform effectiveness and fulfillment efficiency.
 Developed an interactive Excel dashboard using Pivot Tables, Charts, and Slicers for data-driven decision-making.
 # Tools & Skills
-Tools
+ 1)Tools
 
 *Microsoft Excel
 *Pivot Tables
@@ -27,7 +27,7 @@ Tools
 *Slicers
 *Conditional Formatting
 
-Skills
+ 2)Skills
 
 *Data Cleaning
 *Data Transformation
@@ -35,6 +35,7 @@ Skills
 *Dashboard Design
 *Business Analysis
 *KPI Reporting
+
 # Dashboard Features
 1)Customer Analysis
   * Gender-wise order distribution
@@ -51,6 +52,7 @@ Skills
   * Order status monitoring
   * Delivery performance evaluation
   * Sales Channels
+
 Dashboard- DataAnalysisimg1.png
 # Business Recommendations
   * Focus marketing campaigns on adult female customers.
