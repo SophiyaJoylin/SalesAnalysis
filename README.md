@@ -53,7 +53,9 @@ Developed an interactive Excel dashboard using Pivot Tables, Charts, and Slicers
   * Delivery performance evaluation
   * Sales Channels
 
-Dashboard- DataAnalysisimg1.png
+Dashboard
+Sales Analysis Based on Months Sales Analysis  - https://github.com/SophiyaJoylin/SalesAnalysis/blob/main/DataAnalysisimg2.png
+Sales Analysis - https://github.com/SophiyaJoylin/SalesAnalysis/blob/main/DataAnalysisimg1.png
 # Business Recommendations
   * Focus marketing campaigns on adult female customers.
   * Increase inventory for high-performing categories such as Sets and Kurtas.
