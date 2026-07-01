@@ -19,7 +19,7 @@ Assessed product category performance to identify top-selling products and custo
 Compared sales channels and order status to measure platform effectiveness and fulfillment efficiency.
 Developed an interactive Excel dashboard using Pivot Tables, Charts, and Slicers for data-driven decision-making.
 # Tools & Skills
- 1)Tools
+  1)Tools
 
 *Microsoft Excel
 *Pivot Tables
@@ -27,7 +27,7 @@ Developed an interactive Excel dashboard using Pivot Tables, Charts, and Slicers
 *Slicers
 *Conditional Formatting
 
- 2)Skills
+  2)Skills
 
 *Data Cleaning
 *Data Transformation
@@ -53,9 +53,15 @@ Developed an interactive Excel dashboard using Pivot Tables, Charts, and Slicers
   * Delivery performance evaluation
   * Sales Channels
 
-Dashboard
-Sales Analysis Based on Months Sales Analysis  - https://github.com/SophiyaJoylin/SalesAnalysis/blob/main/DataAnalysisimg2.png
-Sales Analysis - https://github.com/SophiyaJoylin/SalesAnalysis/blob/main/DataAnalysisimg1.png
+# Dashboard: https://github.com/SophiyaJoylin/SalesAnalysis/blob/main/Data%20Analysis.xlsx
+
+
+Sales Analysis Based on Months Sales Analysis https://github.com/SophiyaJoylin/SalesAnalysis/blob/main/DataAnalysisimg2.png
+
+
+
+Sales Analysis Changes - https://github.com/SophiyaJoylin/SalesAnalysis/blob/main/DataAnalysisimg1.png
+
 # Business Recommendations
   * Focus marketing campaigns on adult female customers.
   * Increase inventory for high-performing categories such as Sets and Kurtas.
